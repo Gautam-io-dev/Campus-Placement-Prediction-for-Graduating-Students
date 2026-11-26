@@ -38,12 +38,20 @@ pip install -r requirements.txt
 python campus_placement_experiments.py --data Placement_Data_Full_Class.csv --outdir results
 ```
 
-The run takes about two minutes and writes everything to `results/`. To rebuild the PDF from those results
-(needs Google Chrome or Chromium installed):
+The run takes about two minutes and writes everything to `results/`.
+
+## The paper (LaTeX, Springer LNCS, written on Overleaf)
+
+`paper/latex/` is the LaTeX source of the article in the Springer LNCS layout. To regenerate it from `results/`
+(so every number in the paper matches the code):
 
 ```bash
-python paper/build_paper.py
+python paper/build_latex.py
 ```
+
+To compile it on Overleaf: zip the `paper/latex/` folder, then in Overleaf choose *New Project → Upload Project*,
+select the zip, and compile with pdfLaTeX (`llncs.cls` is part of Overleaf's TeX Live). Locally:
+`cd paper/latex && latexmk -pdf main.tex`.
 
 ## Repository layout
 
@@ -52,8 +60,9 @@ python paper/build_paper.py
 | `Placement_Data_Full_Class.csv` | Raw dataset (215 × 15), committed unchanged. `download_data.sh` re-downloads it from Kaggle and checks its hash. |
 | `campus_placement_experiments.py` | The full experiment pipeline. |
 | `results/` | All generated tables (`*.csv`, `*.json`) and figures (`fig1`–`fig10`). |
-| `paper/build_paper.py` | Builds the journal PDF; every number is read from `results/`. `paper/paper.html` is the generated source. |
-| `Gautam_Mishra_Campus_Placement_Journal_Revised.pdf` | The revised paper. |
+| `paper/build_latex.py` | Generates the LaTeX source in `paper/latex/` (`main.tex` + `figures/`); every number is read from `results/`. |
+| `paper/latex/` | Overleaf-ready LaTeX project (Springer LNCS). |
+| `Gautam_Mishra_Campus_Placement_Journal_Revised.pdf` | The revised paper, compiled from `paper/latex/` on Overleaf. |
 
 ### Which file is which table / figure
 
