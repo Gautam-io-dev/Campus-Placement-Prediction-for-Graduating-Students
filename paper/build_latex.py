@@ -197,13 +197,13 @@ def build(r):
          "excluded from $X$; regression target"],
     ], resize=True)
 
-    t_grid = tabular("p{2.6cm}p{2.6cm}p{6.3cm}", ["Model", "Fixed settings", "Grid searched"], [
+    t_grid = tabular(r">{\raggedright\arraybackslash}p{2.3cm}>{\raggedright\arraybackslash}p{2.3cm}>{\raggedright\arraybackslash}p{6.2cm}", ["Model", "Fixed settings", "Grid searched"], [
         ["Majority baseline", r"\texttt{DummyClassifier}, most frequent", "--"],
         ["Logistic Regression", r"L2 penalty, \texttt{max\_iter}=5000",
          r"$C\in\{0.01,0.1,1,10,100\}$; class weight $\in$ \{None, balanced\}"],
         ["$k$-NN", "Euclidean distance", r"$k\in\{3,5,7,9,11,15\}$; weights $\in$ \{uniform, distance\}"],
         ["Gaussian Naive Bayes", "dense one-hot input",
-         r"var\_smoothing $\in\{10^{-9},10^{-7},10^{-5},10^{-3},10^{-2},0.1,0.3,1\}$"],
+         r"var\_smoothing $\in\{10^{-9},10^{-7},10^{-5},10^{-3},$ $10^{-2},0.1,0.3,1\}$"],
         ["Decision Tree", "Gini impurity",
          r"max\_depth $\in\{2,\dots,6,\text{None}\}$; min\_samples\_leaf $\in\{1,5,10\}$; class weight $\in$ \{None, balanced\}"],
         ["Mean / median baseline", r"\texttt{DummyRegressor}", "--"],
@@ -247,8 +247,8 @@ def build(r):
     sub_rows = [[esc(a), esc(g), int(s["n"]), int(s["n_not_placed"]), f"{s['actual_placed_rate']:.2f}",
                  f"{s['predicted_placed_rate']:.2f}", f3(s["accuracy"]), f3(s["recall_placed"]),
                  f3(s["recall_not_placed"]), f3(s["f1"])] for (a, g), s in sub.iterrows()]
-    t_sub = tabular("llrrrrrrrr", ["Attribute", "Group", "$n$", "Not placed", "Actual placed", "Predicted placed",
-                                   "Accuracy", "Recall (Placed)", "At-risk recall", "F1"], sub_rows, resize=True)
+    t_sub = tabular("llrrrrrrrr", ["Attribute", "Group", "$n$", "Not pl.", "Act. rate", "Pred. rate",
+                                   "Acc.", "Rec. (Placed)", "At-risk rec.", "F1"], sub_rows, resize=True)
 
     sal_rows = []
     for m in ["Mean baseline", "Median baseline", "Linear Regression (OLS)", "Ridge (tuned alpha)"]:
@@ -272,7 +272,7 @@ def build(r):
               "T_PARAMS": table("tab:params", "Hyper-parameters selected by inner cross-validation on the training split.", t_params),
               "T_CV": table("tab:cv", "Nested five-fold stratified cross-validation, mean $\\pm$ sd over the outer folds ($n=215$). Best learned F1 in bold.", t_cv),
               "T_ABL": table("tab:abl", "Ablation of winsorisation and PCA (95\\% variance) under the same tuning and evaluation protocol.", t_abl),
-              "T_SUB": table("tab:sub", "Out-of-fold subgroup performance of the tuned Logistic Regression (nested CV, $n=215$). At-risk recall is the share of not-placed students in the group who are flagged.", t_sub),
+              "T_SUB": table("tab:sub", "Out-of-fold subgroup performance of the tuned Logistic Regression (nested CV, $n=215$). Not pl.\\ = not-placed students in the group; Act./Pred.\\ rate = actual/predicted share placed; At-risk rec.\\ = share of not-placed students who are flagged.", t_sub),
               "T_SAL": table("tab:sal", "Conditional salary regression on placed students ($n=148$; test split 118/30; CV = five-fold mean $\\pm$ sd). Errors in INR.", t_sal),
               "T_CRIT": table("tab:crit", "Pre-declared success criteria, checked for the selected model (Logistic Regression).", t_crit)})
 
