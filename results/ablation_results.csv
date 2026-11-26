@@ -1,0 +1,7 @@
+model,setting,test_f1,test_auc,cv_f1_mean,cv_f1_sd,cv_auc_mean,cv_auc_sd
+Logistic Regression,winsorised (default),0.906,0.949,0.909,0.026,0.942,0.032
+Logistic Regression,no winsorisation,0.906,0.949,0.909,0.026,0.942,0.032
+Logistic Regression,winsorised + PCA 95%,0.862,0.923,0.873,0.049,0.931,0.034
+k-NN,winsorised (default),0.889,0.895,0.887,0.021,0.895,0.041
+k-NN,no winsorisation,0.889,0.887,0.88,0.008,0.877,0.039
+k-NN,winsorised + PCA 95%,0.875,0.892,0.89,0.009,0.901,0.034

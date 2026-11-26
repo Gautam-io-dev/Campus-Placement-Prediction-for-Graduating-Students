@@ -1,0 +1,57 @@
+{
+  "sha256": "f4f6ad9e13313a7edd12a71d88adfcec3e5153bf45469199c44e6d47c5de4bd3",
+  "rows": 215,
+  "columns_after_dropping_id": 14,
+  "placed": 148,
+  "not_placed": 67,
+  "missing_by_column": {
+    "gender": 0,
+    "ssc_p": 0,
+    "ssc_b": 0,
+    "hsc_p": 0,
+    "hsc_b": 0,
+    "hsc_s": 0,
+    "degree_p": 0,
+    "degree_t": 0,
+    "workex": 0,
+    "etest_p": 0,
+    "specialisation": 0,
+    "mba_p": 0,
+    "status": 0,
+    "salary": 67
+  },
+  "salary_missing_only_for_not_placed": true,
+  "iqr_outliers": {
+    "ssc_p": 0,
+    "hsc_p": 8,
+    "degree_p": 1,
+    "etest_p": 0,
+    "mba_p": 0
+  },
+  "numeric_ranges": {
+    "ssc_p": [
+      40.89,
+      89.4
+    ],
+    "hsc_p": [
+      37.0,
+      97.7
+    ],
+    "degree_p": [
+      50.0,
+      91.0
+    ],
+    "etest_p": [
+      50.0,
+      98.0
+    ],
+    "mba_p": [
+      51.21,
+      77.89
+    ],
+    "salary": [
+      200000.0,
+      940000.0
+    ]
+  }
+}

@@ -1,0 +1,6 @@
+model,accuracy_mean,accuracy_sd,precision_mean,precision_sd,recall_mean,recall_sd,f1_mean,f1_sd,roc_auc_mean,roc_auc_sd,at_risk_recall_mean,at_risk_recall_sd
+Majority baseline,0.688,0.013,0.688,0.013,1.0,0.0,0.815,0.009,0.5,0.0,0.0,0.0
+Logistic Regression,0.87,0.039,0.882,0.05,0.939,0.029,0.909,0.026,0.942,0.032,0.716,0.137
+k-NN,0.833,0.03,0.831,0.034,0.953,0.045,0.887,0.021,0.895,0.041,0.569,0.097
+Gaussian Naive Bayes,0.837,0.033,0.839,0.03,0.946,0.039,0.889,0.024,0.903,0.058,0.599,0.07
+Decision Tree,0.772,0.03,0.828,0.046,0.852,0.09,0.836,0.027,0.784,0.034,0.601,0.139

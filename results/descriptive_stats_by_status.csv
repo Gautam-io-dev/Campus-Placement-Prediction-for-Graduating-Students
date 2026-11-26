@@ -1,0 +1,16 @@
+,,Not Placed,Placed
+ssc_p,mean,57.54,71.72
+ssc_p,median,56.28,72.5
+ssc_p,std,8.39,8.72
+hsc_p,mean,58.4,69.93
+hsc_p,median,60.33,68.0
+hsc_p,std,9.91,9.33
+degree_p,mean,61.13,68.74
+degree_p,median,61.0,68.0
+degree_p,std,6.37,6.52
+etest_p,mean,69.59,73.24
+etest_p,median,67.0,72.0
+etest_p,std,11.93,13.73
+mba_p,mean,61.61,62.58
+mba_p,median,60.69,62.24
+mba_p,std,5.71,5.88

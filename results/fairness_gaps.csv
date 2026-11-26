@@ -1,0 +1,7 @@
+attribute,selection_rate_gap,base_rate_gap,tpr_gap,at_risk_recall_gap,accuracy_gap
+gender,0.119,0.087,0.033,0.119,0.003
+ssc_b,0.08,0.035,0.007,0.168,0.04
+hsc_b,0.034,0.016,0.013,0.103,0.038
+specialisation,0.279,0.234,0.081,0.25,0.03
+workex,0.24,0.269,0.002,0.372,0.007
+degree_t,0.297,0.248,0.161,0.222,0.083

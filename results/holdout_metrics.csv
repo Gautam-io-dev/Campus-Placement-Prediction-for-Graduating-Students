@@ -1,0 +1,6 @@
+model,accuracy,precision,recall,f1,roc_auc,at_risk_recall,tn,fp,fn,tp,accuracy_ci_low,accuracy_ci_high,f1_ci_low,f1_ci_high,roc_auc_ci_low,roc_auc_ci_high,best_params,f1_gain_vs_baseline,f1_gain_ci_low,f1_gain_ci_high
+Majority baseline,0.698,0.698,1.0,0.822,0.5,0.0,0,13,0,30,0.558,0.837,0.716,0.911,0.5,0.5,"{""strategy"": ""most_frequent""}",,,
+Logistic Regression,0.86,0.853,0.967,0.906,0.949,0.615,8,5,1,29,0.744,0.953,0.821,0.971,0.877,0.995,"{""C"": 0.1, ""class_weight"": null}",0.085,0.01,0.16
+k-NN,0.837,0.848,0.933,0.889,0.895,0.615,8,5,2,28,0.721,0.93,0.792,0.958,0.749,0.988,"{""n_neighbors"": 11, ""weights"": ""distance""}",0.065,-0.018,0.154
+Gaussian Naive Bayes,0.884,0.879,0.967,0.921,0.959,0.692,9,4,1,29,0.791,0.977,0.842,0.984,0.891,1.0,"{""var_smoothing"": 0.3}",0.1,0.022,0.192
+Decision Tree,0.767,0.833,0.833,0.833,0.724,0.615,8,5,5,25,0.651,0.884,0.727,0.923,0.579,0.871,"{""class_weight"": ""balanced"", ""max_depth"": null, ""min_samples_leaf"": 1}",0.009,-0.098,0.111

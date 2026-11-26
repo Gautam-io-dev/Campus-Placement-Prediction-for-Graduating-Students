@@ -1,0 +1,23 @@
+{
+  "selected_model": "Logistic Regression",
+  "C1": {
+    "rule": "CV F1 >= baseline CV F1 + 0.05",
+    "value": 0.094,
+    "pass": true
+  },
+  "C2": {
+    "rule": "CV ROC-AUC >= 0.85",
+    "value": 0.942,
+    "pass": true
+  },
+  "C3": {
+    "rule": "lower 95% CI of held-out F1 gain over baseline > 0",
+    "value": 0.01,
+    "pass": true
+  },
+  "C4": {
+    "rule": "CV recall on Not Placed >= 0.6",
+    "value": 0.716,
+    "pass": true
+  }
+}

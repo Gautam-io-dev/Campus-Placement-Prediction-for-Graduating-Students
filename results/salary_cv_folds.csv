@@ -1,0 +1,21 @@
+model,fold,mae,rmse,r2
+Mean baseline,1,66207.345,92391.491,-0.01
+Mean baseline,2,54433.898,93149.278,-0.001
+Mean baseline,3,69558.192,136270.202,-0.009
+Mean baseline,4,56103.448,72391.417,-0.001
+Mean baseline,5,39577.224,47970.727,-0.304
+Median baseline,1,60000.0,96990.378,-0.113
+Median baseline,2,51500.0,96737.704,-0.079
+Median baseline,3,65633.333,139934.687,-0.064
+Median baseline,4,51724.138,76010.435,-0.103
+Median baseline,5,34137.931,42310.837,-0.014
+Linear Regression (OLS),1,66799.773,97973.043,-0.135
+Linear Regression (OLS),2,55605.491,92275.04,0.018
+Linear Regression (OLS),3,59625.43,129020.014,0.096
+Linear Regression (OLS),4,64106.07,78998.885,-0.192
+Linear Regression (OLS),5,65677.627,77005.854,-2.36
+Ridge (tuned alpha),1,65169.58,91374.451,0.012
+Ridge (tuned alpha),2,49808.497,92772.468,0.007
+Ridge (tuned alpha),3,66418.658,134931.704,0.011
+Ridge (tuned alpha),4,57138.774,71468.238,0.025
+Ridge (tuned alpha),5,43154.805,53565.102,-0.626
